@@ -1,5 +1,3 @@
-package bibliotecauniversitaria;
-
 public class Libro {
 
     private int id;

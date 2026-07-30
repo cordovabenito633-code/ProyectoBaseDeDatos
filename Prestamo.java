@@ -1,4 +1,4 @@
-package ProyectoBaseDeDatos;
+
 
 public class Prestamo {
 

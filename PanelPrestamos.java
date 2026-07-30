@@ -1,9 +1,7 @@
-package ProyectoBaseDeDatos;
-
 import java.awt.*;
 import java.util.List;
 import javax.swing.*;
-
+import javax.swing.table.DefaultTableModel;
 public class PanelPrestamos extends JPanel {
 
     private final JComboBox<Libro> comboLibros;

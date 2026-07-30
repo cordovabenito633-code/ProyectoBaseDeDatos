@@ -1,4 +1,3 @@
-package bibliotecauniversitaria;
 
 import javax.swing.SwingUtilities;
 
