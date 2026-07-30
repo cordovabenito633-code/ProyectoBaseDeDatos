@@ -1,4 +1,3 @@
-package bibliotecauniversitaria;
 
 public class Usuario {
 
